@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GizmoGlow — Tech & Personal Care Reviews</title>
+  <meta name="description" content="Honest reviews and buying guides for tech gadgets and personal care devices." />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Simple, clean, responsive starter CSS for an affiliate site */
+    :root{
+      --bg:#f8fafc; --card:#ffffff; --muted:#64748b; --accent:#0ea5a3; --accent-dark:#0b8380;
+      --radius:14px; --maxw:1100px;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5}
+    .container{max-width:var(--maxw);margin:30px auto;padding:0 20px}
+
+    /* header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:center;margin:18px 0}
+    .hero h1{font-size:28px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .search{display:flex;gap:8px}
+    .search input{flex:1;padding:12px;border-radius:10px;border:1px solid #e6eef6}
+    .search button{padding:12px 14px;border-radius:10px;border:none;background:var(--accent-dark);color:white}
+
+    /* grid */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:18px 0}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(11,13,18,0.03)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .meta{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+    .price{font-weight:700}
+    .btn{display:inline-block;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:white}
+    .btn-outline{border:1px solid #e6eef6;color:var(--muted)}
+
+    /* review excerpt */
+    .excerpt{color:var(--muted);font-size:14px;margin-top:8px}
+
+    /* categories */
+    .categories{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+    .chip{background:white;padding:8px 12px;border-radius:999px;box-shadow:0 4px 12px rgba(11,13,18,0.03);font-weight:600}
+
+    /* article template */
+    article{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,13,18,0.03);margin:18px 0}
+    article h2{margin-top:0}
+    .pros-cons{display:flex;gap:18px;margin-top:12px}
+    .pros-cons>div{flex:1}
+    .disclosure{font-size:13px;color:var(--muted);padding:10px;background:#f1f5f9;border-radius:10px}
+
+    footer{color:var(--muted);font-size:14px;padding:18px 0;text-align:center}
+
+    /* responsive */
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .hero aside{order:2}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">GG</div>
+        <div>
+          <div style="font-weight:700">GizmoGlow</div>
+          <div style="font-size:13px;color:var(--muted)">Tech & Personal Care Reviews</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#tech">Tech</a>
+        <a href="#care">Personal Care</a>
+        <a href="#guides">Guides</a>
+        <a class="cta" href="#">Buyer's Guides</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Honest reviews. Smart choices.</h1>
+        <p>We test and compare the best tech gadgets and personal care devices so you can buy with confidence.</p>
+        <div class="search">
+          <input placeholder="Search reviews, guides, or products..." aria-label="Search site">
+          <button>Search</button>
+        </div>
+
+        <div style="margin-top:16px" class="categories">
+          <div class="chip">Smartwatches</div>
+          <div class="chip">Earbuds</div>
+          <div class="chip">Massage Guns</div>
+          <div class="chip">Hair Tools</div>
+          <div class="chip">Home Automation</div>
+        </div>
+
+        <h3 style="margin-top:18px">Featured reviews</h3>
+        <div class="grid">
+          <!-- Product card: replace image, title, price, and AFFILIATE_LINK -->
+          <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Smartwatch+X" alt="Smartwatch X">
+            <h4 style="margin:8px 0 0">Smartwatch X — Best for Fitness</h4>
+            <div class="excerpt">Accurate heart-rate, 10-day battery, waterproof to 50m.</div>
+            <div class="meta">
+              <div class="price">$129</div>
+              <a class="btn btn-primary" href="AFFILIATE_LINK_HERE" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Massage+Pro" alt="Massage Pro">
+            <h4 style="margin:8px 0 0">Massage Pro — Best for Recovery</h4>
+            <div class="excerpt">Powerful motor, multiple heads, quiet operation.</div>
+            <div class="meta">
+              <div class="price">$89</div>
+              <a class="btn btn-primary" href="AFFILIATE_LINK_HERE" target="_blank" rel="noopener noreferrer">Buy on Store</a>
+            </div>
+          </div>
+
+          <!-- Add more cards as required -->
+        </div>
+      </div>
+
+      <aside class="card" style="height:100%">
+        <h3 style="margin-top:0">Quick Picks</h3>
+        <ul style="padding-left:18px;margin:8px 0;color:var(--muted)">
+          <li>Top earbuds under $100</li>
+          <li>Best hair straighteners 2025</li>
+          <li>Top-rated robot vacuums</li>
+        </ul>
+        <div style="margin-top:12px">
+          <a href="#" class="btn btn-outline" style="width:100%;display:inline-block;text-align:center">Subscribe for Deals</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Example article / review template -->
+    <article>
+      <h2>Review: Smartwatch X — Is it Worth it?</h2>
+      <p class="disclosure"><strong>Affiliate disclosure:</strong> Some links on this page are affiliate links — we earn a commission if you buy through them at no extra cost to you. We only recommend products we trust.</p>
+      <p>Short intro paragraph about the product, what we tested, and the main highlight.</p>
+
+      <div style="display:flex;gap:18px;align-items:center;margin-top:12px">
+        <img src="https://via.placeholder.com/420x260?text=Smartwatch+X+Large" alt="Smartwatch X" style="width:320px;height:200px;object-fit:cover;border-radius:8px">
+        <div>
+          <div style="font-weight:700;font-size:18px">Verdict</div>
+          <div class="excerpt">Great battery and tracking for casual athletes. Not the best for pro features.</div>
+          <div style="margin-top:12px">
+            <a class="btn btn-primary" href="AFFILIATE_LINK_HERE" target="_blank" rel="noopener noreferrer">Check price & reviews</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pros-cons">
+        <div>
+          <h4>Pros</h4>
+          <ul>
+            <li>Excellent battery life</li>
+            <li>Accurate sensors</li>
+            <li>Great value for price</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cons</h4>
+          <ul>
+            <li>Limited third-party apps</li>
+            <li>No offline maps</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin-top:18px">Detailed specs</h3>
+      <table style="width:100%;border-collapse:collapse;margin-top:8px">
+        <tr style="background:#fbfdfe"><td style="padding:8px;border:1px solid #f1f5f9;width:35%">Display</td><td style="padding:8px;border:1px solid #f1f5f9">1.4" AMOLED</td></tr>
+        <tr><td style="padding:8px;border:1px solid #f1f5f9">Battery</td><td style="padding:8px;border:1px solid #f1f5f9">10 days</td></tr>
+        <tr style="background:#fbfdfe"><td style="padding:8px;border:1px solid #f1f5f9">Water resistance</td><td style="padding:8px;border:1px solid #f1f5f9">50m</td></tr>
+      </table>
+
+      <h3 style="margin-top:18px">Where to buy</h3>
+      <p>Use the links below to check current prices and availability.</p>
+      <p style="display:flex;gap:12px">
+        <a class="btn btn-primary" href="AFFILIATE_LINK_HERE" target="_blank" rel="noopener noreferrer">Buy on Amazon</a>
+        <a class="btn btn-outline" href="AFFILIATE_LINK_HERE" target="_blank" rel="noopener noreferrer">Buy on Official Store</a>
+      </p>
+    </article>
+
+    <footer>
+      <div style="max-width:700px;margin:0 auto">© <span id="year"></span> GizmoGlow — Honest reviews. <span style="display:block;margin-top:6px">Affiliate disclosure: we may earn a small commission from purchases made through our links.</span></div>
+    </footer>
+  </div>
+
+  <script>
+    // small JS helpers: replace AFFILIATE_LINK_HERE placeholders easily
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Tip: when launching, replace AFFILIATE_LINK_HERE with your real affiliate URLs (and add rel="nofollow sponsored")
+  </script>
+</body>
+</html>
